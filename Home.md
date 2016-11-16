@@ -1,5 +1,6 @@
 Liste des commandes git :  
   
+git status (check les diff entre le repo local et distant, git diff file pour voir la différence en direct sur un fichier)  
 git add . ou git add file1 file2  
 git commit -m "xxx"  
 git pull origin develop  
