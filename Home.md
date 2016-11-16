@@ -1,7 +1,7 @@
-Liste des commandes git : </br></br>
-
-git add . ou git add file1 file2</br>
-git commit -m "xxx"</br>
+Liste des commandes git :  
+  
+git add . ou git add file1 file2  
+git commit -m "xxx"  
 git pull origin develop</br>
 (gérer ou non le merge)</br>
     Si le merge n'a pas été géré, le corrigé, puis refaire : </br>
