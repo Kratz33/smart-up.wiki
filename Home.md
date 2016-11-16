@@ -1,5 +1,3 @@
-TODO : 
-=> Ajax vote, avec notif ?
-=> Assets css/js, ça s'rait pas mal
-=> Style par pitié !
-=> check si le delete blogslim a pas tout pété (sétonjamay)
+Liste des commandes git : </br></br>
+
+git add . ou git add <file1> <file2>
